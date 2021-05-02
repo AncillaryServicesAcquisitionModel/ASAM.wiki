@@ -1,3 +1,5 @@
+## The following agent strategies are implemented in ASAM
+
 |Market /ancillary service            |Timing                         |Quantity                       |Pricing                                                                                                                         |
 |-------------------------------------|-------------------------------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
 |Day-ahead market                     |- at gate closure              |- all                          |- srmc                                                                                                                          |
