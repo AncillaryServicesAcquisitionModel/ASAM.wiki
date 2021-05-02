@@ -1,0 +1,1 @@
+[licence](https://github.com/AncillaryServicesAcquisitionModel/ASAM/blob/main/LICENSE)
