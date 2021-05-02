@@ -1,10 +1,8 @@
-# Classes, functions, global variables
+## Overview of classes:
 
-Overview of classes:
 ![overview_classes](https://github.com/AncillaryServicesAcquisitionModel/ASAM/blob/main/doc/img/classes.png)
 
-ASAM has the following classes, methods and global variables.
-
+## Table of classes, methods and global variables in ASAM
 
 |Class name                           |Methods                        |Variables                      |
 |-------------------------------------|-------------------------------|-------------------------------|
