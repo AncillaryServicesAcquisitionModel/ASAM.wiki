@@ -1,6 +1,9 @@
 Welcome to the ASAM wiki!
 
 Here you can find additional information about the model.
+
+***
+
 [1 Classes, methods, global-variables](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/1-Classes,-methods,-global-variables)
 
 See an overview of the model and a default simulation process below.
