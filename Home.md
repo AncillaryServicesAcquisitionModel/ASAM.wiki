@@ -4,9 +4,11 @@ Here you can find additional information about the model.
 
 ***
 
-[1 Classes, methods, global-variables](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/1-Classes,-methods,-global-variables)
-[2 Market rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules)
+[1 Classes, methods, global-variables](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/1-Classes,-methods,-global-variables)<br/>
+[2 Market rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules)<br/>
+[3 Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies)
 
+***
 See an overview of the model and a default simulation process below.
 
 ![ASAM overview](https://github.com/AncillaryServicesAcquisitionModel/ASAM/blob/main/doc/img/ASAM_overview.png)
