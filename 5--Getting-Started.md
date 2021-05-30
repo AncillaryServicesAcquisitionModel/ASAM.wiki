@@ -8,11 +8,11 @@
 ## Preparing simulation
 5.	Set-up the input data in a .xlsx template. A template can be found [here ]( https://github.com/AncillaryServicesAcquisitionModel/ASAM/tree/main/simulation_examples/simple_use_case_APEN21) and a description of the input parameters is available in the wiki [Input Parametershttps://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/4-Input-parameters). 
 6.	Open the ASAM class “main” and provide the following directories as well as the name of the input file. You can use an editor such as  Spyder (https://www.spyder-ide.org/).
-•	Input directory (directory of input excel file and other input files):
+    • Input directory (directory of input excel file and other input files):
 Idir = r'input_data/'
-•	Output directory 
+    • Output directory 
 rdir=r'results/'
-•	Filename
+    • Filename
 iname = "example_scenario.xlsx"
 
 ## Simulation and results. 
