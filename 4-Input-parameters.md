@@ -42,33 +42,33 @@
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | agent 	| string{All, asset_owner} 	| If all, same strategies for all   agents. Otherwise strategies per agents must be provided in several rows. 	|
-| DAM_quantity 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| IDM_quantity 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| RDM_quantity 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| DAM_pricing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| IDM_pricing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| RDM_pricing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| IDM_timing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| RDM_timing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| IBM_quantity 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| IBM_pricing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| IBM_timing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| BEM_quantity 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| BEM_pricing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| BEM_timing 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| ramp_limits 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| start_stop_costs 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
-| min_up_down_time 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
+| DAM_quantity 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| IDM_quantity 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| RDM_quantity 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 		|
+| DAM_pricing 	| string 	|for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 		|
+| IDM_pricing 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| RDM_pricing 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| IDM_timing 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| RDM_timing 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| IBM_quantity 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| IBM_pricing 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| IBM_timing 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| BEM_quantity 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| BEM_pricing 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| BEM_timing 	| string 	|for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| ramp_limits 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| start_stop_costs 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
+| min_up_down_time 	| string 	| for options see wiki page [Agent Strategies](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies) 	|
 
 ## Market rules
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
-| gate_opening_time 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
-| gate_closure_time 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
-| acquisition_method 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
-| pricing_method 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
-| order_types 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
-| provider_accreditation 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
+| gate_opening_time 	| string 	| for options see wiki page [Market Rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules) 	|
+| gate_closure_time 	| string 	| for options see wiki page [Market Rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules) 	|
+| acquisition_method 	| string 	| for options see wiki page [Market Rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules) 	|
+| pricing_method 	| string 	| for options see wiki page [Market Rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules) 	|
+| order_types 	| string 	| for options see wiki page [Market Rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules) 	|
+| provider_accreditation 	| string 	| for options see wiki page [Market Rules](https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules) 	|
 
 
 ## Forecast Errors
