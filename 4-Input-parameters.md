@@ -1,3 +1,9 @@
+* ASAM simulations require a set of input data. 
+* Most simulation data is provided in a .xlsx file with several tabs. [Here](https://github.com/AncillaryServicesAcquisitionModel/ASAM/tree/main/simulation_examples/simple_use_case_APEN21) you can find a template. 
+* The input parameters are described per .xlsx tab below. 
+* Next to the .xlsx file, there maybe a need for a .h5 file, which contains pdf kernels of the imbalance price. This file is required when the imbalance price determined based on a random draw from a conditional probability density function. Please consult this [publication](https://arxiv.org/abs/2104.13047) for more information. [Here](https://github.com/AncillaryServicesAcquisitionModel/ASAM/tree/main/simulation_examples/simple_use_case_APEN21) you can find a template. 
+
+
 ## Simulation task
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
@@ -100,9 +106,9 @@
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | scenario 	| string 	| scenario name provided as   residual_load_scenario in simulation_task 	|
-| delivery_day 	| integer 	|  	|
-| delivery_hour 	| integer {>0,  <= 24} 	|  	|
-| delivery_time 	| integer {>0,  <= 96} 	|  	|
+| delivery_day 	| integer 	|  	day of delivery|
+| delivery_hour 	| integer {>0,  <= 24} 	|  	hour of delivery |
+| delivery_time 	| integer {>0,  <= 96} 	|  	MTU of delivery |
 | residual_load_DA 	| float {>=0 ,< 1} 	| day-ahead residual load (load   minus expected renewable energies generation) in p.u. of system generation   capacity 	|
 | load_DA_cor 	| float {>=0 ,< 1} 	| day-ahead load (load minus   expected renewable energies generation) in p.u. of system generation capacity 	|
 | asset_availability 	| float {>=0 ,< 1} 	| Optionally assets_name may be   added here with their availability between 0 and 1 p.u. (pmax). However, this   is only needed for assets which have unavailabilities within the scenario. 	|
