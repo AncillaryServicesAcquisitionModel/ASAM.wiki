@@ -1,3 +1,4 @@
+## Simulation task
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | simulation_name 	| string 	| name of simulation 	|
@@ -17,6 +18,7 @@
 | plots_during_simulation 	| string {at_end, every_step,   every_change} 	| When (and how often) to plot   simulation results 	|
 | solver_name 	| string {cbc, glpk, gurobi,   cplex}  	| solver name supported by PyPSA   and installed on your machine or server 	|
 
+## Portfolios
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | asset_name 	| string 	| e.g. asset_1 	|
@@ -36,6 +38,7 @@
 | start_up_cost 	| integer 	| Fix cost  per start (EUR) 	|
 | shut_down_cost 	| integer 	| Fix cost  per stop (EUR) 	|
 
+## Agent strategies
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | agent 	| string{All, asset_owner} 	| If all, same strategies for all   agents. Otherwise strategies per agents must be provided in several rows. 	|
@@ -57,6 +60,7 @@
 | start_stop_costs 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
 | min_up_down_time 	| string 	| for options   https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/3-Agent-Strategies 	|
 
+##Market rules
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | gate_opening_time 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
@@ -66,6 +70,8 @@
 | order_types 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
 | provider_accreditation 	| string 	| https://github.com/AncillaryServicesAcquisitionModel/ASAM/wiki/2-Market-rules 	|
 
+
+##Forecast Errors
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | identification_day 	| integer 	| moment (day) of identification   of forecast error by agent 	|
@@ -77,6 +83,7 @@
 | error_magnitude_pu 	| float {>0 ,< 1} 	| p.u. agent generation capacity 	|
 | who 	| string {All, asset_owner,   system_e_randomly_distributed} 	| All: same forecast error for all   agents<br>     asset_owner: forecast error for specific agent<br>     system_e_randomly_distributed: a system forecast error is randomly   distributed among agents 	|
 
+##Congestions
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | identification_day 	| integer 	| moment (day) of identification   of congestion by grid operator 	|
@@ -89,6 +96,7 @@
 | down_area 	| string 	| grid area name 	|
 | up_area 	| string 	| grid area name 	|
 
+##Day-ahead residual load
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | scenario 	| string 	| scenario name provided as   residual_load_scenario in simulation_task 	|
@@ -99,6 +107,7 @@
 | load_DA_cor 	| float {>=0 ,< 1} 	| day-ahead load (load minus   expected renewable energies generation) in p.u. of system generation capacity 	|
 | asset_availability 	| float {>=0 ,< 1} 	| Optionally assets_name may be   added here with their availability between 0 and 1 p.u. (pmax). However, this   is only needed for assets which have unavailabilities within the scenario. 	|
 
+##Opportunity_costs
 | parameter 	| value 	| description 	|
 |-	|-	|-	|
 | price_data 	| string {IB_price_short,   IB_price_long} 	| name of the imabalance price 	|
