@@ -14,5 +14,5 @@
 
 ## Simulation and results. 
 7.	Execute “Main” to simulate your scenarios. The number of assets, the number of simulated timestamps, and your solver determine the required simulation time.  For stylized scenarios a laptop will suffice. For larger studies it is recommended to use a server for the simulations. This enables also parallel simulation of scenarios or sensitivity analyses.  We recommend to use cluster methods to reduce the number of simulated timestamps (see e.g. [Time Series Aggregation Model](https://tsam.readthedocs.io/en/latest/) ).
-8.	Results are stored in various .png figures and one result .xlsx file. Depending on the settings (e.g. including inter-temporal results) the .xlsx may have a size of several 100 MB. The file may be used for further post-processing such as scenario comparisons. 
+8.	Results are stored in various .png figures and in a .xlsx file. Depending on the settings (e.g. including inter-temporal results) the .xlsx may have a size of several 100 MB. The file may be used for further post-processing such as scenario comparisons. 
 	
